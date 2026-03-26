@@ -1,0 +1,7 @@
+# requirements.txt
+ultralytics==8.0.207
+opencv-python==4.8.1.78
+streamlit==1.29.0
+numpy==1.24.3
+pillow==10.1.0
+requests==2.31.0
